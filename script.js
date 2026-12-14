@@ -47,11 +47,19 @@
 // alert(`Your Simple Interest is :${si}`);
 
 //Q8 Average of Three Numbers
-let A = Number(prompt("Enter first Number"));
-let B = Number(prompt("Enter Second Number"));
-let C = Number(prompt("Enter Third Number"));
+// let A = Number(prompt("Enter first Number"));
+// let B = Number(prompt("Enter Second Number"));
+// let C = Number(prompt("Enter Third Number"));
 
-let sum = A + B + C;
-let Avg = sum / 3;
+// let sum = A + B + C;
+// let Avg = sum / 3;
 
-alert(`Average of three number is : ${Avg}`);
+// alert(`Average of three number is : ${Avg}`);
+
+//Q9 Temperature Converter
+let celsius = Number(prompt("Entet Temprature in Celsius"));
+
+let covert = (celsius * 1.8);
+let Fahrenheit = covert + 32;
+
+alert(`Temprature in Fahrenheit : ${Fahrenheit}`);
