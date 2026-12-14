@@ -37,11 +37,21 @@
 
 //Q-7 Simple Interest Calculator
 
-let principal = Number(prompt("Enter Radius in ₹"));
-let rate = Number(prompt("Enter Radius in %"));
-let time = Number(prompt("Enter Radius in year"));
+// let principal = Number(prompt("Enter Radius in ₹"));
+// let rate = Number(prompt("Enter Radius in %"));
+// let time = Number(prompt("Enter Radius in year"));
 
-let upper = principal * rate * time;
-let si = upper / 100;
+// let upper = principal * rate * time;
+// let si = upper / 100;
 
-alert(`Your Simple Interest is :${si}`);
+// alert(`Your Simple Interest is :${si}`);
+
+//Q8 Average of Three Numbers
+let A = Number(prompt("Enter first Number"));
+let B = Number(prompt("Enter Second Number"));
+let C = Number(prompt("Enter Third Number"));
+
+let sum = A + B + C;
+let Avg = sum / 3;
+
+alert(`Average of three number is : ${Avg}`);
