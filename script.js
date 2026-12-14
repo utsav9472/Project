@@ -26,7 +26,7 @@
 // alert(`Area Of Rectangle is : ${Area} square meter`);
 
 
-//Q2 Area of Circle
+//Q3 Area of Circle
 let radius=Number(prompt("Enter Radius in Meter "));
 
 let circlearea =radius*radius;
