@@ -18,12 +18,20 @@
 
 //Q2 Area of Rectangle
 
-let length=Number(prompt("Enter length in Meter "));
-let width=Number(prompt("Enter Width in Meter "));
+// let length=Number(prompt("Enter length in Meter "));
+// let width=Number(prompt("Enter Width in Meter "));
 
-let Area =length * width;
+// let Area =length * width;
 
-alert(`Area Of Rectangle is : ${Area} square meter`);
+// alert(`Area Of Rectangle is : ${Area} square meter`);
+
+
+//Q2 Area of Circle
+let radius=Number(prompt("Enter Radius in Meter "));
+
+let circlearea =radius*radius;
+
+alert(`Area Of Circle is : ${circlearea} square meter`);
 
 
 
