@@ -1,4 +1,4 @@
-//Q1 Calculator
+//Q1-4 Calculator
 
 // let num1 = Number(prompt("Enter your Number A"));
 // let num2 = Number(prompt("Enter your Number B"));
@@ -16,7 +16,7 @@
 // alert("Division Is :" + num6);
 
 
-//Q2 Area of Rectangle
+//Q5 Area of Rectangle
 
 // let length=Number(prompt("Enter length in Meter "));
 // let width=Number(prompt("Enter Width in Meter "));
@@ -26,7 +26,7 @@
 // alert(`Area Of Rectangle is : ${Area} square meter`);
 
 
-//Q3 Area of Circle
+//Q6 Area of Circle
 let radius=Number(prompt("Enter Radius in Meter "));
 
 let circlearea =radius*radius;
