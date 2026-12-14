@@ -1,15 +1,31 @@
-let num1 = Number(prompt("Enter your Number A"));
-let num2 = Number(prompt("Enter your Number B"));
-let result =document.getElementById("display");
+//Q1 Calculator
 
-let num3 = num1+num2;
-let num4 =num1-num2;
-let num5 = num1*num2;
-let num6 = num1/num2;
+// let num1 = Number(prompt("Enter your Number A"));
+// let num2 = Number(prompt("Enter your Number B"));
+// let result =document.getElementById("display");
+
+// let num3 = num1+num2;
+// let num4 =num1-num2;
+// let num5 = num1*num2;
+// let num6 = num1/num2;
 
 
-alert("Sum Is : " + num3);
-alert("Subtraction Is :" +num4);
-alert("Multiplication Is :" +num5);
-alert("Division Is :" + num6);
+// alert("Sum Is : " + num3);
+// alert("Subtraction Is :" +num4);
+// alert("Multiplication Is :" +num5);
+// alert("Division Is :" + num6);
+
+
+//Q2 Area of Rectangle
+
+let length=Number(prompt("Enter length in Meter "));
+let width=Number(prompt("Enter Width in Meter "));
+
+let Area =length * width;
+
+alert(`Area Of Rectangle is : ${Area} square meter`);
+
+
+
+
 
