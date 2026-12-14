@@ -57,9 +57,17 @@
 // alert(`Average of three number is : ${Avg}`);
 
 //Q9 Temperature Converter
-let celsius = Number(prompt("Entet Temprature in Celsius"));
+// let celsius = Number(prompt("Entet Temprature in Celsius"));
 
-let covert = (celsius * 1.8);
-let Fahrenheit = covert + 32;
+// let covert = (celsius * 1.8);
+// let Fahrenheit = covert + 32;
 
-alert(`Temprature in Fahrenheit : ${Fahrenheit}`);
+// alert(`Temprature in Fahrenheit : ${Fahrenheit}`);
+
+//Q10 Total Bill Calculator
+
+let price = Number(prompt("Enter Price Of Product in ₹"));
+let quntity = Number(prompt("Enter Quntity Of Product"));
+
+let Bill = price * quntity;
+alert(`Your Total Bill is: ${Bill} ₹`);
