@@ -27,13 +27,21 @@
 
 
 //Q6 Area of Circle
-let radius=Number(prompt("Enter Radius in Meter "));
+// let radius = Number(prompt("Enter Radius in Meter "));
 
-let circlearea =radius*radius;
+// let circlearea = radius * radius;
 
-alert(`Area Of Circle is : ${circlearea} square meter`);
-
-
+// alert(`Area Of Circle is : ${circlearea} square meter`);
 
 
 
+//Q-7 Simple Interest Calculator
+
+let principal = Number(prompt("Enter Radius in ₹"));
+let rate = Number(prompt("Enter Radius in %"));
+let time = Number(prompt("Enter Radius in year"));
+
+let upper = principal * rate * time;
+let si = upper / 100;
+
+alert(`Your Simple Interest is :${si}`);
